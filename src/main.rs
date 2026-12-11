@@ -44,7 +44,7 @@ fn main() {
         let mut due = String::from("none");
         let mut repeat = String::from("none");
 
-        let mut i: i32 = 1;
+        let mut i: usize = 2; 
         while i < args.len() {
             if args[i] == "--due" && i + 1 < args.len() {
                 due = args[i + 1].clone();
